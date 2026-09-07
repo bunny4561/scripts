@@ -70,7 +70,7 @@ cp /home/ec2-user/scripts/samp/expense-shell/backend.service /etc/systemd/system
 dnf install mysql -y &>>$LOG_FILE_NAME
 VALIDATE $? "Installing mysql client"
 
-mysql -h 172.31.20.69 -uroot -pExpenseApp@1 < /app/schema/backend.sql &>>$LOG_FILE_NAME
+mysql -h 172.31.18.29 -uroot -pExpenseApp@1 < /app/schema/backend.sql &>>$LOG_FILE_NAME
 VALIDATE $? "Setting up transaction schemas and tables"
 
 systemctl daemon-reload &>>$LOG_FILE_NAME
