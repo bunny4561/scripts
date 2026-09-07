@@ -27,9 +27,10 @@ CHECK_ROOT() {
 
 CHECK_ROOT
 
+mkdir -p $LOGS_FOLDER
+
 echo "Script executed at $TIMESTAMP" &>>$LOG_FILE_NAME
 
-mkdir -p /var/log/expense_shell_logs &>>$LOG_FILE_NAME
 
 dnf module disable nodejs -y &>>$LOG_FILE_NAME
 VALIDATE $? "Disabling nodejs"
