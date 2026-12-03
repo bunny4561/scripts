@@ -19,7 +19,7 @@ VALIDATE(){
     fi
 }
 
-SOURCE_DIR="/home/ec2-user/app-logs"
+SOURCE_DIR="/home/ec2-user/app_logs"
 LOGS_FOLDER="/var/log/shellscript_logs"
 LOG_FILE=$(echo $0 | cut -d "." -f1)
 TIMESTAMP=$(date +%Y-%m-%d-%H-%M-%S)
