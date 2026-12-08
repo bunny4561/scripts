@@ -13,7 +13,7 @@ echo "Files to be deleted are: $FILES_TO_DELETE"
 
 while read -r file
 do
-    echo "Deleting files: $file &>>$LOG_FILE_NAME
+    echo "Deleting files: $file" &>>$LOG_FILE_NAME
     rm -rf $file
-    echo "Deleted files: $file
+    echo "Deleted files: $file"
 done <<< $FILES_TO_DELETE
