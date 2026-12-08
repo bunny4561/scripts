@@ -1,7 +1,7 @@
 #!/bin/bash
 
-SOURCE_DIR=" "
-LOG_FOLDER=" "
+SOURCE_DIR="/home/ec2-user/app-logs"
+LOG_FOLDER="/home/ec2-user/shellscript-logs"
 LOG_FILE=$(echo $0 | cut -d "." -f1)
 TIMESTAMP=$(date +%Y-%m-%d-%H-%M-%S)
 LOG_FILE_NAME="$LOG_FOLDER/$LOG_FILE-$TIMESTAMP.log"
