@@ -1,0 +1,14 @@
+---
+- name: Install nginx and start nginx
+  hosts: all
+  become: yes
+  tasks:
+  - name: Intall nginx
+    ansible.builtin.package:
+      name: nginx
+      state: present
+  - name: start nginx
+    ansible.builtin.package:
+      name: nginx
+      state: started
+      enabled: yes
