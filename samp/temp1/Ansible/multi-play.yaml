@@ -1,0 +1,14 @@
+---
+- name: Multiplay
+  hosts: local
+  connection: local
+  tasks:
+  - name: Play1 and Task1
+    ansible.builtin.debug:
+      msg: "Play1 and Task2"
+  - name: Play2 and Task2
+    ansible.builtin.debug:
+      msg: "Play2 and Task2"
+  - name: Play3 and task3
+    ansible.builtin.debug:
+      msg: "Hello This is Play3 and Task3"
