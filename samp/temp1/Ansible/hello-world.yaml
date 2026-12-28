@@ -4,5 +4,5 @@
   connection: local
   tasks:
   - name: Print Hello-World
-    ansible.builtin.deebug:
+    ansible.builtin.debug:
       msg: "Hello-World"
