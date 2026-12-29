@@ -5,7 +5,7 @@
   vars:
     COURSE: "Devops with AWS"
     DURATION: 120hrs
-    TRAINSER: Teja
+    TRAINER: Teja
   tasks:
   - name: Play level variables
     ansible.builtin.debug:
