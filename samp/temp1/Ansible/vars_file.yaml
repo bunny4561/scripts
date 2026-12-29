@@ -2,7 +2,7 @@
 - name: Vars from a files
   hosts: local
   connection: local
-  vars_file:
+  vars_files:
   - course.yaml
   tasks:
   - name: Vars from a files
