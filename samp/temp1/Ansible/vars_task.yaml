@@ -1,0 +1,21 @@
+---
+- name: play level and task level variables
+  hosts: local
+  connection: local
+  vars:
+    COURSE: "Devops with AWS"
+    DURATION: 120hrs
+    TRAINSER: Teja
+  tasks:
+  - name: Play level variables
+    ansible.builtin.debug:
+      msg: "Play level variables are course is {{COURSE}}, for about duration is {{DURATION}} and Trainer is {{TRAINER}}"
+  - name: task level variables
+    vars:
+      COURSE: "GCP COURSE"
+      DURATION: 140hrs
+    ansible.builtin.debug:
+      msg: "Now Task level variables are course is {{COURSE}} and duration is {{DURATION}} and trainer is {{TRAINER}}"
+  - name: Global variables
+    ansible.builtin.debug:
+      msg: "{{COURSE}}"

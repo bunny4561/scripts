@@ -1,0 +1,10 @@
+---
+- name: Vars from a files
+  hosts: local
+  connection: local
+  vars_file:
+  - course.yaml
+  tasks:
+  - name: Vars from a files
+    ansible.builtin.debug:
+      msg: "Vars from files are course is {{COURSE}}, Duration is {{DURATION}} and trainer is {{TRAINER}} and greet is {{GREET}}"

@@ -1,0 +1,13 @@
+---
+- name: Play level variables
+  hosts: local
+  conection: local
+  vars:
+    COURSE: "Devops with aws"
+    DURATION: 120hrs
+    TRAINER: Teja
+  tasks:
+  - name: Play level variables Print
+    ansible.builtin.debug:
+     msg: "play level variables are Course is {{COURSE}}, Duration is {{DURATION}}, and Trainer is {{TRAINER}}"
+     
