@@ -1,7 +1,7 @@
 ---
 - name: Play level variables
   hosts: local
-  conection: local
+  connection: local
   vars:
     COURSE: "Devops with aws"
     DURATION: 120hrs
