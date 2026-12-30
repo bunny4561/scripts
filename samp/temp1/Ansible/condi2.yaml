@@ -1,0 +1,15 @@
+---
+- name: Dynamic taking number and saying it is greater or less than 15
+  hosts: local
+  connection: local
+  tasks:
+  - name: print given number is greater than 15
+    ansible.builtin.debug:
+      msg: "given number {{ num1 }} is greater than 15"
+    when: num1 > 15
+  - name: print given number is less than 15
+    ansible.builtin.debug:
+      msg: "Given number {{ num1 }} is less than 15"
+    when: num1 < 15
+
+    
