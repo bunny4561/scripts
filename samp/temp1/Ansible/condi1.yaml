@@ -1,0 +1,15 @@
+---
+- name: Using conditions checking if given number is grater or less than 15
+  hosts: local
+  connection: local
+  vars:
+    num: 10
+  tasks:
+  - name: print given number is greater than 15
+    ansible.builtin.debug:
+      msg: Given number {{ num }} is greater than 15
+    when: num > 15
+  - name: print given is lesser than 15
+    ansible.builtin.debug:
+      msg: "Given number {{ num }} is less than 15"
+    when: num < 15
