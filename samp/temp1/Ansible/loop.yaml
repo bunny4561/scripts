@@ -1,7 +1,6 @@
 ---
 - name: print using loop
   hosts: local
-  connection: local
   tasks:
   - name: print using loop
     ansible.builtin.debug:
