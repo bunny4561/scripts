@@ -1,0 +1,9 @@
+---
+- name: variables in dynamic run time execution
+  hosts: local
+  connection: local
+  tasks:
+  - name: variables in dynamic run time execution
+    ansible.builtin.debug:
+      msg: " now course is {{ COURSE }}, duration is {{ DURATION }} and trainer is {{ TRAINER }}"
+      
