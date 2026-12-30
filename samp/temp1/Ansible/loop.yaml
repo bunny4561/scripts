@@ -1,0 +1,12 @@
+---
+- name: print using loop
+  hosts: local
+  connection: local
+  tasks:
+  - name: print using loop
+    ansible.builtin.debug:
+      msg: "Print the values which declared using loop {{item}}"
+    loop:
+    - Suresh
+    - ramesg
+    - teja
