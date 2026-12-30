@@ -1,0 +1,21 @@
+--- 
+- name: Print devops course information using datatypes
+  hosts: local
+  connection: local
+  vars:
+    course_name: "Devops with AWS" #String
+    duration: 120 #number
+    topics: #list
+    - linux
+    - shell
+    - ansible
+    - aws
+    live: true #boolean
+    tools: #Map, key-value pairs
+      ci: jenkins
+      cloud: aws
+      containerization: docker
+  tasks:
+  - name: Print devosp course information using datatypes
+    ansible.builtin.debug:
+      msg: "Hello I am learning {{ course_name }}, duration: {{ duration }}, topics are: {{ topics }}, is it live?: {{ live }}, tools covered are: {{ tools }}"
